@@ -1,0 +1,46 @@
+.quadrado {border: 3px solid black;
+position: absolute;
+width: 100px;
+height: 100px;
+margin: 10px;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.quadrado1 {
+
+    left: 0px;
+    top: 0px;
+    background-color: rgb(2, 252, 98);
+}
+
+
+.quadrado2 {
+
+    bottom: 0px;
+    left: 0px;
+    background-color: rgb(252, 2, 2);
+}
+
+.quadrado3 { 
+
+    
+    bottom: 0px;
+    right: 0px;
+    background-color: aquamarine;
+}
+
+.quadrado4 {
+
+    right: 0px;
+    top: 0px;
+    background-color: rgb(12, 16, 231);
+
+
+
+
+}
+
+
+
+
+
